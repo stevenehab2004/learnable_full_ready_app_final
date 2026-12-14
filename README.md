@@ -9,5 +9,5 @@ Run:
    npm run dev
 
 This app supports both:
-- AI mode when Ollama is running
+- AI model when Ollama is running
 - Demo mode fallback when Ollama is offline
